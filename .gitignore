@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+*.zip
+evals/empty-wordlists/
+.ruff_cache/
+.pytest_cache/
+.venv/
+*.log
